@@ -6,30 +6,29 @@
     <title>Nurse Registration</title>
     <link rel="stylesheet" href="../Nurse-CSS/style.css">
 </head>
-<body>
+<body class="auth-page">
     <div class="header">
         <h1>Hospital Management System</h1>
         <h3>Nurse Portal</h3>
     </div>
 
-    <form onsubmit="return validateForm()">
-        <fieldset>
-            <legend>Register</legend>
+    <form onsubmit="return validateRegistrationForm()">
+        <fieldset aria-label="Register">
             <table>
                 <tr>
-                    <td><label for="Name">Full Name:</label>
+                    <td><label for="NurseName">Full Name:</label>
                     </td>
-                    <td><input type="text" id="Name" name="Name" placeholder="Enter your full name">
+                    <td><input type="text" id="NurseName" name="NurseName" placeholder="Enter your full name">
                         <div class="error" id="NameError">
                             
                         </div>
                     </td>
                 </tr>
                 <tr>
-                    <td><label for ="NurseID">Nurse ID</label>
+                    <td><label for="NurseId">Nurse ID</label>
                     </td>
-                    <td><input type="text" id="NurseID" name="NurseID" placeholder="Enter nurse ID">
-                        <div class="error" id="NurseIDError">
+                    <td><input type="text" id="NurseId" name="NurseId" placeholder="Enter nurse ID">
+                        <div class="error" id="NurseIdError">
 
                         </div>
                     </td>

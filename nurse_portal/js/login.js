@@ -1,32 +1,5 @@
 console.log("JS Connected");
 
-let attemptsLeft = 3;
-
-function lockLoginButton()
-{
-    let button = document.getElementById("submit");
-    let secondsLeft = 30;
-
-    button.disabled = true;
-    document.getElementById("AttemptText").innerHTML = "Too many attempts. Try again in " + secondsLeft + " seconds.";
-
-    let timer = setInterval(function ()
-    {
-        secondsLeft--;
-        if(secondsLeft > 0)
-        {
-            document.getElementById("AttemptText").innerHTML = "Too many attempts. Try again in " + secondsLeft + " seconds.";
-        }
-        else
-        {
-            clearInterval(timer);
-            button.disabled = false;
-            attemptsLeft = 3;
-            document.getElementById("AttemptText").innerHTML = "You have 3 attempts.";
-        }
-    }, 1000);
-}
-
 function validateLoginEmail()
 {
     let Email = document.getElementById("LoginEmail").value.trim();
@@ -83,22 +56,11 @@ function validateLoginForm()
     {
         let Email = document.getElementById("LoginEmail").value.trim().toLowerCase();
         showResult(true, "Login details for " + Email + " are valid.");
-        attemptsLeft = 3;
-        document.getElementById("AttemptText").innerHTML = "You have 3 attempts.";
         window.location.href = "nurse-patients.html";
     }
     else
     {
         showResult(false, "");
-        attemptsLeft--;
-        if(attemptsLeft===0)
-        {
-            lockLoginButton();
-        }
-        else
-        {
-            document.getElementById("AttemptText").innerHTML = "Attempts left: " + attemptsLeft;
-        }
     }
     return false;
 }
