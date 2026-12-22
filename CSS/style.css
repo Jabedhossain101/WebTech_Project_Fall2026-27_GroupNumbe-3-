@@ -174,3 +174,12 @@ form a:hover{
 .footer h5{
     margin: 5px;
 }
+
+
+form p.error
+{
+    color: red;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: left;
+}
