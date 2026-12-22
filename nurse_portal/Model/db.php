@@ -24,7 +24,7 @@ class NurseDatabase
 
     public function __construct()
     {
-        // Match these values to the MySQL settings in your local XAMPP.
+        
         $host = "127.0.0.1";
         $username = "root";
         $password = "";
