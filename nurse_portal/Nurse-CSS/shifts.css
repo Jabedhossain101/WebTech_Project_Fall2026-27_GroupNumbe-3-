@@ -1,4 +1,4 @@
-/* Shift page only. Keep the shared Nurse Portal theme. */
+
 .shift-layout {
     display: grid;
     grid-template-columns: minmax(330px, 2fr) minmax(0, 3fr);
