@@ -32,3 +32,21 @@
     text-align: center;
     margin-top: 20px;
 }
+
+/* Remember Me: checkbox and text in one line */
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 12px 0;
+}
+
+.remember input {
+    width: auto;
+    margin: 0;
+}
+
+.remember label {
+    margin: 0;
+    font-weight: normal;
+}
