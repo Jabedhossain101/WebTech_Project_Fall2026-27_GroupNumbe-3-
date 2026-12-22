@@ -20,7 +20,7 @@ class NurseDatabase
 
     return $exists;
 }
-    private $connection;
+    protected $connection;
 
     public function __construct()
     {

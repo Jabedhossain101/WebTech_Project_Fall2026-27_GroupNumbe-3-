@@ -1,0 +1,128 @@
+/* Shift page only. Keep the shared Nurse Portal theme. */
+.shift-layout {
+    display: grid;
+    grid-template-columns: minmax(330px, 2fr) minmax(0, 3fr);
+    align-items: start;
+    gap: 20px;
+}
+.shift-panel {
+    min-width: 0;
+    padding: 22px;
+    background: #fffef5;
+    border: 1px solid #bec69d;
+    border-radius: 12px;
+    color: #33471f;
+}
+.shift-panel h2 {
+    font-size: 21px;
+    line-height: 1.25;
+    margin: 0;
+}
+.shift-page #shiftForm, .shift-panel fieldset {
+    margin: 0;
+    min-width: 0;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+}
+.shift-panel .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+#shiftFields > label, .shift-choices legend {
+    font-weight: bold;
+    display: block;
+    padding: 0;
+    margin: 20px 0 7px;
+}
+.shift-panel input[type="date"], .shift-panel select, .shift-panel textarea {
+    background: white;
+    color: #273717;
+}
+.shift-panel textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+#shiftFields span, #shiftCount {
+    font-size: 14px;
+    font-weight: normal;
+    color: #57654a;
+}
+.shift-panel .shift-choices {
+    margin-top: 20px;
+}
+.shift-choices label {
+    margin: 0 6px 0 0;
+    padding: 5px 0;
+    cursor: pointer;
+    font-size: 14px;
+}
+.shift-choices input {
+    margin: 0 3px 0 0;
+}
+.shift-heading, .shift-row, .shift-buttons, .shift-page .form-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.shift-page .form-actions {
+    margin-top: 8px;
+    justify-content: flex-start;
+}
+.shift-page button {
+    padding: 10px 14px;
+    font-size: 14px;
+}
+.shift-page button:disabled {
+    opacity: .65;
+    cursor: wait;
+}
+.shift-page .secondary, .shift-page .cancel-shift {
+    color: #3f5622;
+    background: transparent;
+    border-color: #a9b78a;
+}
+.shift-page .secondary:hover {
+    background: #ebf0dc;
+}
+.shift-page .cancel-shift {
+    color: #982d27;
+    border-color: #dfb1aa;
+}
+.shift-page .cancel-shift:hover {
+    background: #fff0ed;
+}
+#shiftStatus:empty { margin: 0; }
+#shiftStatus:not(:empty) { margin: 16px 0 0; line-height: 1.4; }
+#shiftStatus.success { color: #26632f; }
+#emptyShifts {
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 20px 0 0;
+    color: #546647;
+}
+#shiftList {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0 0;
+}
+.shift-row {
+    border-top: 1px solid #d7dec6;
+    padding: 16px 0;
+}
+.shift-row:last-child { padding-bottom: 0; }
+.shift-details { flex: 1 1 190px; min-width: 0; overflow-wrap: anywhere; }
+.shift-row p { margin: 5px 0 0; line-height: 1.4; }
+.shift-row .notes { white-space: pre-wrap; color: #526348; font-size: 14px; }
+.shift-buttons { gap: 6px; }
+.shift-buttons button { padding: 8px 10px; }
+@media (max-width: 830px) {
+    .shift-layout { grid-template-columns: minmax(0, 1fr); }
+    .shift-panel { padding: 17px; }
+}
