@@ -63,6 +63,44 @@ select:focus {
     margin-top: 10px;
 }
 
+.success {
+    color: #2e7d32;
+    margin-top: 10px;
+}
+
+/* Error text under a form field (PHP validation) */
+.error {
+    display: block;
+    color: #d32f2f;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+/* Small forms inside table rows (Confirm, Cancel, View buttons) */
+.inline-form {
+    display: inline;
+}
+
+.inline-form input {
+    width: auto;
+}
+
+/* Remember Me checkbox on the login page */
+.remember {
+    margin-top: 12px;
+}
+
+.remember input {
+    width: auto;
+    margin: 0 6px 0 0;
+}
+
+.remember label {
+    display: inline;
+    margin: 0;
+    font-weight: normal;
+}
+
 a {
     color: #1e88e5;
     text-decoration: none;
@@ -170,4 +208,15 @@ th {
 .details-box {
     margin-top: 18px;
     line-height: 1.8;
+}
+
+/* Submit buttons made with <input type="submit"> */
+input[type="submit"] {
+    width: auto;
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+.action-btn {
+    font-size: 13px;
 }
