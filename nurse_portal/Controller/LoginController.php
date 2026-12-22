@@ -21,7 +21,7 @@ function nurseLoginSuccess(bool $ajaxLogin): void
         nurseLoginJson(200, ["success" => true]);
     }
 
-    // A normal form submission still works without JavaScript.
+    
     header("Location: nurse-patients.php", true, 303);
     exit;
 }
