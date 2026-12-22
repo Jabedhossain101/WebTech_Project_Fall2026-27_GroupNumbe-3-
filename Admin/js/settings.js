@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', function () {
-  const admin = requireAdminAuth();
-  if (!admin) return;
+
+
 
   const form = document.getElementById('settingsForm');
   const savedMsg = document.getElementById('settingsMsg');
@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', function () {
   document.getElementById('hospitalName').value =
     localStorage.getItem('hms_hospital_name') || 'City Care Hospital';
   document.getElementById('supportEmail').value =
-    localStorage.getItem('hms_support_email') || admin.email;
+    localStorage.getItem('hms_support_email') || document.getElementById("supportEmail").defaultValue;
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
@@ -23,3 +23,4 @@ document.addEventListener('DOMContentLoaded', function () {
     savedMsg.textContent = 'Settings saved successfully.';
   });
 });
+

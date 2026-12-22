@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', function () {
-  if (!requireAdminAuth()) return;
+
 
   const patients = [
     { name: 'Rahim Mia', age: 34, phone: '01711000001', condition: 'Fever' },
@@ -66,3 +66,4 @@ document.addEventListener('DOMContentLoaded', function () {
 
   renderPatients();
 });
+

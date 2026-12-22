@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', function () {
-  if (!requireAdminAuth()) return;
+
 
   const stats = {
     doctors: 14,
@@ -29,3 +29,4 @@ document.addEventListener('DOMContentLoaded', function () {
     activityForm.reset();
   });
 });
+

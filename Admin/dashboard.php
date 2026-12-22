@@ -1,3 +1,7 @@
+<?php
+require_once __DIR__.'/Model/session.php';
+if (empty($_SESSION['admin_id'])) go('login.php');
+?>
 <!DOCTYPE html>
 <html lang="en">
 
@@ -13,17 +17,17 @@
   <div class="layout">
     <aside class="sidebar">
       <h2>Admin</h2>
-      <a href="dashboard.html" class="active">Dashboard</a>
-      <a href="doctors.html">Doctors</a>
-      <a href="patients.html">Patients</a>
-      <a href="appointments.html">Appointments</a>
-      <a href="billing.html">Billing</a>
-      <a href="settings.html">Settings</a>
+      <a href="dashboard.php" class="active">Dashboard</a>
+      <a href="doctors.php">Doctors</a>
+      <a href="patients.php">Patients</a>
+      <a href="appointments.php">Appointments</a>
+      <a href="billing.php">Billing</a>
+      <a href="settings.php">Settings</a>
     </aside>
     <main class="main">
       <div class="topbar">
-        <span id="adminWelcome"></span>
-        <button type="button" id="logoutBtn" class="danger">Logout</button>
+        <span id="adminWelcome">Logged in as <?= e($_SESSION['name']) ?> (<?= e($_SESSION['email']) ?>)</span>
+        <form method="post" action="Controller/Logout.php"><input type="hidden" name="csrf" value="<?= e(token()) ?>"><button class="danger">Logout</button></form>
       </div>
       <div class="card">
         <h3>Overview</h3>
@@ -52,7 +56,7 @@
       </div>
     </main>
   </div>
-  <script src="js/auth.js"></script>
+  
   <script src="js/dashboard.js"></script>
 </body>
 
