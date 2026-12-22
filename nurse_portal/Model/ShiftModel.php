@@ -1,7 +1,7 @@
 <?php
 require_once __DIR__ . "/db.php";
 
-// In db.php, NurseDatabase::$connection must be protected for its child class.
+
 class ShiftModel extends NurseDatabase
 {
     public function myShifts(int $nurseId): array
@@ -29,7 +29,7 @@ class ShiftModel extends NurseDatabase
 
     public function updateShift(int $nurseId, int $shiftId, string $date, string $type, string $ward, string $notes): bool
     {
-        // Both IDs are checked in the query that changes the record.
+        
         $sql = "UPDATE shifts SET shift_date = ?, shift_type = ?, ward = ?, notes = ?
                 WHERE shift_id = ? AND nurse_ref_id = ?";
         $stmt = $this->connection->prepare($sql);
@@ -38,7 +38,7 @@ class ShiftModel extends NurseDatabase
         $changed = $stmt->affected_rows;
         $stmt->close();
 
-        // Saving the existing values also counts as a successful edit.
+        
         if ($changed === 1) {
             return true;
         }
