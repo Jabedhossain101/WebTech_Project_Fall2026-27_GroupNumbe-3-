@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nurse Registration</title>
     <link rel="stylesheet" href="../Nurse-CSS/style.css">
+    <script src="../js/CheckNurseId.js" defer></script>
 </head>
 <body class="auth-page">
     <div class="header">
@@ -27,9 +28,9 @@
                 <tr>
                     <td><label for="NurseId">Nurse ID</label></td>
                     <td>
-                        <input type="text" id="NurseId" name="NurseId"
+                        <input type="text" id="NurseId" name="NurseId" aria-describedby="nurseIdResponse"
                             placeholder="Example: NURSE001" value="<?= nurseHtml($nurseId) ?>">
-                        <div class="error"><?= nurseHtml($nurseIdError) ?></div>
+                        <div id="nurseIdResponse" class="error" aria-live="polite"><?= nurseHtml($nurseIdError) ?></div>
                     </td>
                 </tr>
                 <tr>

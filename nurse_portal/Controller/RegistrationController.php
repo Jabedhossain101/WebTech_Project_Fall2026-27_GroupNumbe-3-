@@ -3,6 +3,39 @@
 require_once __DIR__ . "/session.php";
 require_once __DIR__ . "/../Model/db.php";
 
+// Handle the AJAX request before normal registration.
+if ($_SERVER["REQUEST_METHOD"] === "POST" && nursePost("checkNurseId") === "1") {
+    header("Content-Type: application/json; charset=utf-8");
+    header("Cache-Control: no-store");
+
+    $nurseId = trim(nursePost("NurseId"));
+    $available = false;
+
+    if (!nurseFormIsValid()) {
+        http_response_code(403);
+        $message = "Form expired. Please refresh the page.";
+    } elseif (!preg_match('/\A[a-zA-Z0-9_-]{4,30}\z/', $nurseId)) {
+        http_response_code(422);
+        $message = "Use 4 to 30 letters, numbers, hyphens or underscores.";
+    } elseif (!method_exists("NurseDatabase", "nurseIdExists")) {
+        http_response_code(500);
+        $message = "Nurse ID check is missing in Model/db.php.";
+    } else {
+        try {
+            $database = new NurseDatabase();
+            $available = !$database->nurseIdExists($nurseId);
+            $message = $available ? "Nurse ID is available." : "Nurse ID already exists.";
+        } catch (mysqli_sql_exception $error) {
+            http_response_code(500);
+            error_log("Nurse ID check failed. MySQL error code " . $error->getCode());
+            $message = "Database error. Please try again.";
+        }
+    }
+
+    echo json_encode(["available" => $available, "message" => $message]);
+    exit;
+}
+
 $name = "";
 $nurseId = "";
 $email = "";
