@@ -2,6 +2,24 @@
 
 class NurseDatabase
 {
+    public function nurseIdExists($nurseId)
+{
+    $sql = "SELECT id FROM nurses WHERE nurse_id = ?";
+
+    $stmt = $this->connection->prepare($sql);
+
+    $stmt->bind_param("s", $nurseId);
+
+    $stmt->execute();
+
+    $stmt->store_result();
+
+    $exists = $stmt->num_rows > 0;
+
+    $stmt->close();
+
+    return $exists;
+}
     private $connection;
 
     public function __construct()
