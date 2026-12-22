@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="../css/dashboard.css">
 </head>
 <body>
+    
 <div class="layout">
     <aside class="sidebar">
         <h2>Doctor Panel</h2>
