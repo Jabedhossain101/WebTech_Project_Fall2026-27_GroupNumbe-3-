@@ -9,34 +9,35 @@ function collect_data()
     let Time = validTime();
     let Reason = validReason();
     let BloodGroup = validBloodGroup();
-    let AppointmentDate= validAppointmentDate();
+    let AppointmentDate = validAppointmentDate();
 
-    if(Name && ID && Doctor && Dept && Date && Time && Reason&& BloodGroup&& Age&& AppointmentTime&&AppointmentDate)
+    if(Name && ID && Age && BloodGroup && Doctor && Dept && AppointmentDate && Time && Reason)
     {
-        let Message = document.getElementById("Message");
+        document.getElementById("Message").innerHTML = "";
 
-        Message.style.color = "green";
-        Message.innerHTML = "Appointment Booked Successfully!";
+        return true;
     }
     else
     {
         document.getElementById("Message").innerHTML = "";
-    }
 
-    return false;
+        return false;
+    }
 }
 
+
+// Validate Patient Name
 function validName()
 {
     let Name = document.getElementById("PatientName").value;
     let Error = document.getElementById("NameError");
 
-    if(Name == "")
+    if(Name.trim() == "")
     {
         Error.innerHTML = "*Please Enter Your Name";
         return false;
     }
-    else if(Name.length < 6)
+    else if(Name.trim().length < 6)
     {
         Error.innerHTML = "Name Must Carry At Least 6 Characters";
         return false;
@@ -60,32 +61,44 @@ function validID()
         Error.innerHTML = "*Please Enter Your Patient ID";
         return false;
     }
+    else if(!/^[1-9][0-9]*$/.test(ID))
+    {
+        Error.innerHTML = "Please Enter a Valid Patient ID";
+        return false;
+    }
     else
     {
         Error.innerHTML = "";
         return true;
     }
 }
+
+
+// Validate Patient Age
 function validAge()
 {
     let PAge = document.getElementById("PatientAge").value;
     let Error = document.getElementById("AgeError");
 
-    if(PAge=="")
+    if(PAge == "")
     {
         Error.innerHTML = "* Please!! Enter the Age";
+        return false;
     }
-    else if(PAge<0 || PAge>100)
+    else if(PAge < 1 || PAge > 110)
     {
-        Error.innerHTML = "Age Must Be between 0-100";
+        Error.innerHTML = "Age Must Be between 1-110";
+        return false;
     }
     else
     {
-        Error.innerHTML = "Patient Age: " + PAge;
+        Error.innerHTML = "";
+        return true;
     }
-    return false;
 }
 
+
+// Validate Doctor
 function validDoctor()
 {
     let Doctor = document.getElementById("Doctor").value;
@@ -103,8 +116,11 @@ function validDoctor()
     }
 }
 
-function validBloodGroup(){
-       let BloodGroup = document.getElementById("BloodGroup").value;
+
+// Validate Blood Group
+function validBloodGroup()
+{
+    let BloodGroup = document.getElementById("BloodGroup").value;
     let Error = document.getElementById("BloodError");
 
     if(BloodGroup == "")
@@ -117,10 +133,13 @@ function validBloodGroup(){
         Error.innerHTML = "";
         return true;
     }
-
 }
-function validAppointmentDate(){
-       let AppointmentDate= document.getElementById("AppointmentDate").value;
+
+
+// Validate Appointment Date
+function validAppointmentDate()
+{
+    let AppointmentDate = document.getElementById("AppointmentDate").value;
     let Error = document.getElementById("DateError");
 
     if(AppointmentDate == "")
@@ -133,9 +152,10 @@ function validAppointmentDate(){
         Error.innerHTML = "";
         return true;
     }
-
 }
 
+
+// Validate Department
 function validDept()
 {
     let Dept = document.getElementById("Department").value;
@@ -153,6 +173,8 @@ function validDept()
     }
 }
 
+
+// Validate Appointment Time
 function validTime()
 {
     let Time = document.getElementById("AppointmentTime").value;
@@ -177,7 +199,7 @@ function validReason()
     let Reason = document.getElementById("Reason").value;
     let Error = document.getElementById("ReasonError");
 
-    if(Reason == "")
+    if(Reason.trim() == "")
     {
         Error.innerHTML = "*Please Enter Your Reason";
         return false;
@@ -201,4 +223,6 @@ function clearMessage()
     document.getElementById("TimeError").innerHTML = "";
     document.getElementById("ReasonError").innerHTML = "";
     document.getElementById("Message").innerHTML = "";
+    document.getElementById("AgeError").innerHTML = "";
+    document.getElementById("BloodError").innerHTML = "";
 }
