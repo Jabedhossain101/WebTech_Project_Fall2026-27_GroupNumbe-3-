@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', function () {
-  if (!requireAdminAuth()) return;
+
 
   const bills = [{ patient: 'Rahim Mia', amount: 1500, status: 'Unpaid' }];
 
@@ -48,3 +48,4 @@ document.addEventListener('DOMContentLoaded', function () {
 
   renderBills();
 });
+

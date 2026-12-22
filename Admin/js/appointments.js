@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', function () {
-  if (!requireAdminAuth()) return;
+
 
   const appointments = [
     {
@@ -59,3 +59,4 @@ document.addEventListener('DOMContentLoaded', function () {
 
   renderAppointments();
 });
+

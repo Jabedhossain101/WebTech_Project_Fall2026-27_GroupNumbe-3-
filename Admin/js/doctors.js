@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', function () {
-  if (!requireAdminAuth()) return;
+
 
   const doctors = [
     { id: 1, name: 'Dr. Karim Uddin', dept: 'Cardiology', status: 'Approved' },
@@ -62,3 +62,4 @@ document.addEventListener('DOMContentLoaded', function () {
 
   renderDoctors();
 });
+
