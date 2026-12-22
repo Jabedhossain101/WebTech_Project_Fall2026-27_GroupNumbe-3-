@@ -1,0 +1,366 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 28px 20px;
+    color: #556b2f;
+    background-color: #f5f5dc;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+.header{
+    padding: 22px 26px;
+    margin: 8px 0 18px;
+    color: #f5f5dc;
+    background-color: #556b2f;
+    border-radius: 12px;
+}
+
+.header h1{
+    margin: 0;
+    font-size: 26px;
+}
+
+.header h3{
+    margin: 6px 0 0;
+    color: #f5f5dc;
+    font-size: 15px;
+    font-weight: normal;
+}
+
+.topnav{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 20px;
+}
+
+.topnav a{
+    display: inline-block;
+    padding: 11px 16px;
+    color: #556b2f;
+    background-color: #f5f5dc;
+    border: 1px solid #aeb68b;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.topnav a:hover,
+.topnav a[aria-current="page"]{
+    color: #f5f5dc;
+    background-color: #556b2f;
+    border-color: #556b2f;
+}
+
+.logout-wrap{
+    margin: 18px 0 0;
+    text-align: right;
+}
+
+.logout-wrap form{
+    max-width: none;
+    margin: 0;
+}
+
+.logout-wrap .logout-button{
+    display: inline-block;
+    padding: 9px 16px;
+    color: #ffffff;
+    background-color: #a62d2d;
+    border: 1px solid #a62d2d;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logout-wrap .logout-button:hover{
+    background-color: #751b1b;
+    border-color: #751b1b;
+}
+
+.link{
+    margin: 18px 0 0;
+    color: #556b2f;
+    text-align: center;
+}
+
+a{
+    color: #155c0b;
+    font-weight: bold;
+}
+
+form{
+    max-width: 760px;
+    margin: 18px auto;
+    background-color: #f5f5dc;
+    border-radius: 12px;
+}
+
+fieldset{
+    padding: 22px;
+    margin: 0;
+    background-color: #f5f5dc;
+    border: 1px solid #aeb68b;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(85, 107, 47, 0.12);
+}
+
+.dashboard-form{
+    padding: 22px;
+    background-color: #f5f5dc;
+    border: 1px solid #aeb68b;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(85, 107, 47, 0.12);
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td{
+    padding: 10px 8px;
+    vertical-align: top;
+}
+
+th{
+    padding: 10px 8px;
+    color: #556b2f;
+    background-color: #f5f5dc;
+    text-align: left;
+}
+
+td:first-child{
+    width: 32%;
+    font-weight: bold;
+}
+
+label{
+    margin-right: 12px;
+    display: inline-block;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="file"],
+select,
+textarea{
+    width: 100%;
+    padding: 10px 12px;
+    color: #556b2f;
+    background-color: #f5f5dc;
+    border: 1px solid #aeb68b;
+    border-radius: 7px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="date"]:focus,
+input[type="file"]:focus,
+select:focus,
+textarea:focus{
+    border-color: #556b2f;
+    outline: 2px solid rgba(85, 107, 47, 0.2);
+}
+
+input::placeholder,
+textarea::placeholder{
+    color: #66470e;
+    opacity: 1;
+}
+
+option{
+    color: #66470e;
+    background-color: #f5f5dc;
+}
+
+textarea{
+    min-height: 120px;
+    resize: vertical;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    accent-color: #556b2f;
+}
+
+input[type="submit"],
+input[type="reset"],
+button{
+    padding: 10px 18px;
+    color: #f5f5dc;
+    background-color: #556b2f;
+    border: 1px solid #556b2f;
+    border-radius: 7px;
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+button:hover{
+    background-color: #465724;
+    border-color: #465724;
+}
+
+input[type="reset"]:hover{
+    color: #f5f5dc;
+}
+
+.form-actions{
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    padding-top: 8px;
+}
+
+.error{
+    margin: 4px 0 0;
+    color: #c62828;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: left;
+}
+
+.success{
+    margin: 4px 0 0;
+    color: #04a53a;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: left;
+}
+
+.auth-page{
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.auth-page .header{
+    width: 100%;
+    max-width: 520px;
+    margin: 8px auto;
+    text-align: center;
+}
+
+.auth-page form{
+    width: 100%;
+    max-width: 520px;
+    margin: 12px auto 0;
+}
+
+.auth-page fieldset{
+    padding: 24px 28px;
+}
+
+.auth-page table,
+.auth-page tbody,
+.auth-page tr,
+.auth-page td{
+    display: block;
+    width: 100%;
+}
+
+.auth-page td{
+    padding: 5px 0;
+    border: 0;
+}
+
+.auth-page td:first-child{
+    padding-top: 12px;
+}
+
+.auth-page .form-actions{
+    padding-top: 12px;
+}
+
+.auth-page .form-actions input[type="submit"]{
+    width: 100%;
+    padding: 12px;
+}
+
+.dashboard-page{
+    max-width: 1080px;
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+.dashboard-page main{
+    flex: 1;
+}
+
+.dashboard-page form{
+    max-width: none;
+    margin-top: 0;
+}
+
+.dashboard-page .logout-wrap{
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+@media (max-width: 600px){
+    body{
+        padding: 16px 12px;
+    }
+
+    .header{
+        padding: 18px;
+    }
+
+    .header h1{
+        font-size: 22px;
+    }
+
+    .topnav{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .topnav a{
+        text-align: center;
+    }
+
+    .dashboard-page table,
+    .dashboard-page tbody,
+    .dashboard-page tr,
+    .dashboard-page td{
+        display: block;
+        width: 100%;
+    }
+
+    .dashboard-page td{
+        padding: 6px 0;
+        border: 0;
+    }
+
+    .dashboard-page td:first-child{
+        padding-top: 12px;
+    }
+
+    fieldset,
+    .auth-page fieldset{
+        padding: 17px 14px;
+    }
+
+    .dashboard-form{
+        padding: 17px 14px;
+    }
+}
