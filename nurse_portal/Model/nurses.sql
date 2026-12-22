@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS webtech_medi_lab02
+    CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
+USE webtech_medi_lab02;
+
+CREATE TABLE IF NOT EXISTS nurses (
+    id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    full_name VARCHAR(100) NOT NULL,
+    nurse_id VARCHAR(30) NOT NULL UNIQUE,
+    email VARCHAR(254) NOT NULL UNIQUE,
+    password_hash VARCHAR(255) NOT NULL
+);

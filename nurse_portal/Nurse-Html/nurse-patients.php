@@ -1,24 +1,27 @@
+<?php require_once __DIR__ . "/../Controller/require-login.php"; ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nurse Dashboard</title>
+    <title>Patient Management</title>
     <link rel="stylesheet" href="../Nurse-CSS/style.css">
 </head>
 <body class="dashboard-page">
     <div class="header">
         <h1>Nurse Portal</h1>
-        <h3>Patient Management</h3>
+        <h3>Nurse Dashboard</h3>
     </div>
     <nav class="topnav" aria-label="Nurse portal">
-        <a href="nurse-patients.html" aria-current="page">Patient Management</a>
-        <a href="nurse-medicines.html">Medicine Management</a>
-        <a href="nurse-shifts.html">Shift Scheduling</a>
+        <a href="nurse-patients.php" aria-current="page">Patient Management</a>
+        <a href="nurse-medicines.php">Medicine Management</a>
+        <a href="nurse-shifts.php">Shift Scheduling</a>
     </nav>
     <main>
+        <p>Welcome, <strong><?= nurseHtml($_SESSION["nurse_name"]) ?></strong>!</p>
+        <h2>Patient Management</h2>
         <form id="patientForm" onsubmit="return validatePatientForm()" onreset="resetPatientForm()">
-            <fieldset aria-label="Add Patient">
+            <div class="dashboard-form">
                 <table>
                     <tr>
                         <td><label for="PatientName">Name</label></td>
@@ -75,11 +78,14 @@
                         </td>
                     </tr>
                 </table>
-            </fieldset>
+            </div>
         </form>
     </main>
     <div class="logout-wrap">
-        <a class="logout-button" href="nurse-login.html">Logout</a>
+        <form method="post" action="nurse-logout.php">
+            <input type="hidden" name="form_token" value="<?= nurseHtml(nurseFormToken()) ?>">
+            <button class="logout-button" type="submit">Logout</button>
+        </form>
     </div>
     <script src="../js/patients.js"></script>
 </body>

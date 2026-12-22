@@ -62,7 +62,12 @@ body{
     text-align: right;
 }
 
-.logout-button{
+.logout-wrap form{
+    max-width: none;
+    margin: 0;
+}
+
+.logout-wrap .logout-button{
     display: inline-block;
     padding: 9px 16px;
     color: #ffffff;
@@ -74,7 +79,7 @@ body{
     text-decoration: none;
 }
 
-.logout-button:hover{
+.logout-wrap .logout-button:hover{
     background-color: #751b1b;
     border-color: #751b1b;
 }
@@ -86,7 +91,7 @@ body{
 }
 
 a{
-    color: #556b2f;
+    color: #155c0b;
     font-weight: bold;
 }
 
@@ -100,6 +105,14 @@ form{
 fieldset{
     padding: 22px;
     margin: 0;
+    background-color: #f5f5dc;
+    border: 1px solid #aeb68b;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(85, 107, 47, 0.12);
+}
+
+.dashboard-form{
+    padding: 22px;
     background-color: #f5f5dc;
     border: 1px solid #aeb68b;
     border-radius: 12px;
@@ -121,10 +134,6 @@ th{
     color: #556b2f;
     background-color: #f5f5dc;
     text-align: left;
-}
-
-th, td{
-    border-bottom: 1px solid #aeb68b;
 }
 
 td:first-child{
@@ -169,12 +178,12 @@ textarea:focus{
 
 input::placeholder,
 textarea::placeholder{
-    color: #6f7f45;
+    color: #66470e;
     opacity: 1;
 }
 
 option{
-    color: #556b2f;
+    color: #66470e;
     background-color: #f5f5dc;
 }
 
@@ -222,7 +231,7 @@ input[type="reset"]:hover{
 
 .error{
     margin: 4px 0 0;
-    color: #556b2f;
+    color: #c62828;
     font-size: 13px;
     font-weight: bold;
     text-align: left;
@@ -230,7 +239,7 @@ input[type="reset"]:hover{
 
 .success{
     margin: 4px 0 0;
-    color: #556b2f;
+    color: #04a53a;
     font-size: 14px;
     font-weight: bold;
     text-align: left;
@@ -348,6 +357,10 @@ input[type="reset"]:hover{
 
     fieldset,
     .auth-page fieldset{
-        padding: 18px 14px;
+        padding: 17px 14px;
+    }
+
+    .dashboard-form{
+        padding: 17px 14px;
     }
 }

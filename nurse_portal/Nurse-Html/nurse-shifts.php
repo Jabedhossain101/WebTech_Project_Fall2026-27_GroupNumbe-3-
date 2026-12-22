@@ -1,3 +1,4 @@
+<?php require_once __DIR__ . "/../Controller/require-login.php"; ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,13 +13,13 @@
         <h3>Shift Scheduling</h3>
     </div>
     <div class="topnav">
-        <a href="nurse-patients.html">Patient Management</a>
-        <a href="nurse-medicines.html">Medicine Management</a>
-        <a href="nurse-shifts.html">Shift Scheduling</a>
+        <a href="nurse-patients.php">Patient Management</a>
+        <a href="nurse-medicines.php">Medicine Management</a>
+        <a href="nurse-shifts.php" aria-current="page">Shift Scheduling</a>
     </div>
 
     <form id="shiftForm" onsubmit="return validateShiftForm()" onreset="resetShiftForm()">
-        <fieldset aria-label="Schedule a Shift">
+        <div class="dashboard-form">
             <table>
                 <tr>
                     <td>
@@ -72,10 +73,13 @@
                     </td>
                 </tr>
             </table>
-        </fieldset>
+        </div>
     </form>
     <div class="logout-wrap">
-        <a class="logout-button" href="nurse-login.html">Logout</a>
+        <form method="post" action="nurse-logout.php">
+            <input type="hidden" name="form_token" value="<?= nurseHtml(nurseFormToken()) ?>">
+            <button class="logout-button" type="submit">Logout</button>
+        </form>
     </div>
     <script src="../js/shifts.js"></script>
 </body>
