@@ -1,5 +1,4 @@
 <?php
-// login na kora thakle kono page dekhte parbe na
 session_start();
 
 if(empty($_SESSION["loged_in"]))

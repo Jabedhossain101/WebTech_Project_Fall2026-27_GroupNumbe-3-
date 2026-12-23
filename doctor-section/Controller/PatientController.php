@@ -11,7 +11,6 @@ function validateSearch(string $Search): string
     return "";
 }
 
-// patient der table er row banay
 function showRows(array $Patients)
 {
     if(count($Patients) == 0)
@@ -32,7 +31,6 @@ function showRows(array $Patients)
 
 $db = new Database();
 
-// AJAX: search box e likhle
 if(isset($_POST["ajax"]))
     {
         $Search = trim($_POST["search"] ?? "");

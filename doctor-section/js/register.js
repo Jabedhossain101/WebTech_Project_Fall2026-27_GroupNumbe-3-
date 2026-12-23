@@ -1,4 +1,4 @@
-// AJAX 1: username likhar sathe sathe check
+// AJAX 1: username check
 function checkUser() {
     let username = document.getElementById("username").value;
 

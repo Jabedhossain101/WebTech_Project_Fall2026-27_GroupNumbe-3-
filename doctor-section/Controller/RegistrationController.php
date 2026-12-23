@@ -91,7 +91,6 @@ $Name = $Password = $Email = $UserName = $Phone = $Department = "";
 $NameError = $PhoneError = $EmailError = $UserNameError = $PasswordError = $DepartmentError = "";
 
 
-// AJAX: username available kina check
 if(isset($_POST["checkUser"]))
     {
         $UserName = trim($_POST["username"] ?? "");
@@ -109,7 +108,7 @@ if(isset($_POST["checkUser"]))
     }
 
 
-// Register button click korle
+// Register button click 
 if(($_SERVER["REQUEST_METHOD"] ?? "") == "POST")
     {
         $Name = trim($_POST["Name"] ?? "");
