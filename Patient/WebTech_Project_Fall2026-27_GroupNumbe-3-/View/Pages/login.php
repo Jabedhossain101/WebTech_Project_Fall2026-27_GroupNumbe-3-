@@ -47,7 +47,6 @@ require_once __DIR__ . "/../../Controller/LoginController.php";
                                 </p>
                             </td>
                         </tr>
-
                         <tr>
                             <td>
                                 <label for="Password">Password:</label>
@@ -71,22 +70,24 @@ require_once __DIR__ . "/../../Controller/LoginController.php";
                                     id="Remember"
                                     name="Remember"
                                     <?php if($Remember) echo "checked"; ?>>
-                                Remember me
+
+                                  Remember me
+                                  
 
                                 <a href="">Forgot Password?</a>
-                            </td>
-                        </tr>
-                    </table>
-                </fieldset>
 
-                <input type="submit" id="submit" value="Login">
+                               </td>
+                            </tr>     
+                        </table>
+                             
+                    </fieldset>
+                             <input type="submit" id="submit" value="Login">
 
                 <p><?php echo $Message; ?></p>
 
                 <p>Don't have an account?
                     <a href="register.php">Register</a>
                 </p>
-
                 <p><a href="">Back to Home</a></p>
 
             </form>
@@ -96,7 +97,6 @@ require_once __DIR__ . "/../../Controller/LoginController.php";
                 <p>Your Health, Our Priority</p>
                 <p>Care for Every Patient, Every Day.</p>
             </div>
-
         </div>
     </body>
 </html>

@@ -10,27 +10,20 @@ require_once __DIR__ . "/../../Controller/RegistrationController.php";
     <link rel="stylesheet" href="../../CSS/Style.css">
     <title>Patient Registration</title>
 </head>
-
 <body>
-
     <div class="container">
-
         <div class="header">
             <img src="../../Assets/logo.png" id="logo">
             <h1>Patient Registration</h1>
         </div>
-
         <div class="topnav">
             <a href="">Home</a>
             <a href="">About</a>
             <a href="">Contact</a>
         </div>
-
         <form method="post" action="">
-
             <fieldset>
                 <legend>Patient Information</legend>
-
                 <table>
 
                     <!-- Patient Name -->
