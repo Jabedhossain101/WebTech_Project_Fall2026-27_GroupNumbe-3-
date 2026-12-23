@@ -126,8 +126,6 @@ require_once __DIR__ . "/../../Controller/PatientDashboardController.php";
                 <p>Your Health, Our Priority</p>
                 <p>Care for Every Patient, Every Day.</p>
             </div>
-
         </div>
-
     </body>
 </html>

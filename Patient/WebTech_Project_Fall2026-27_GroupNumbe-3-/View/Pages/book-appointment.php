@@ -41,19 +41,14 @@ require_once __DIR__ . "/../../Controller/BookAppointmentController.php";
             </div>
 
             <div class="main-content">
-
                 <h2>Book Your Appointment</h2>
                 <p>Fill in the form below to book an appointment.</p>
-
                 <form method="post" action=""
                     onreset="clearMessage()"
                     novalidate>
-
                     <fieldset>
                         <legend>Patient Information</legend>
-
                         <table>
-
                             <tr>
                                 <td>
                                     <label for="PatientName">Patient Name:</label>
@@ -79,12 +74,10 @@ require_once __DIR__ . "/../../Controller/BookAppointmentController.php";
                                         readonly>
                                 </td>
                             </tr>
-
                             <tr>
                                 <td>
                                     <label for="BloodGroup">Blood Group:</label>
                                 </td>
-
                                 <td>
                                     <select id="BloodGroup" name="BloodGroup">
                                         <option value="">-- Select Blood Group --</option>
@@ -97,26 +90,19 @@ require_once __DIR__ . "/../../Controller/BookAppointmentController.php";
                                         <option value="AB+" <?php echo ($BloodGroup == "AB+") ? "selected" : ""; ?>>AB+</option>
                                         <option value="AB-" <?php echo ($BloodGroup == "AB-") ? "selected" : ""; ?>>AB-</option>
                                     </select>
-
                                     <p id="BloodError" class="error"></p>
                                 </td>
                             </tr>
-
                         </table>
                     </fieldset>
-
                     <br>
-
                     <fieldset>
                         <legend>Doctor Information</legend>
-
                         <table>
-
                             <tr>
                                 <td>
                                     <label for="Doctor">Select Doctor:</label>
                                 </td>
-
                                 <td>
                                     <select id="Doctor" name="Doctor">
                                         <option value="">Select Doctor</option>
@@ -124,11 +110,9 @@ require_once __DIR__ . "/../../Controller/BookAppointmentController.php";
                                         <option value="Dr. Ahmed" <?php echo ($Doctor == "Dr. Ahmed") ? "selected" : ""; ?>>Dr. Ahmed</option>
                                         <option value="Dr. Karim" <?php echo ($Doctor == "Dr. Karim") ? "selected" : ""; ?>>Dr. Karim</option>
                                     </select>
-
                                     <p id="DoctorError" class="error"></p>
                                 </td>
                             </tr>
-
                             <tr>
                                 <td>
                                     <label for="Department">Department:</label>
@@ -142,21 +126,15 @@ require_once __DIR__ . "/../../Controller/BookAppointmentController.php";
                                         <option value="Neurology" <?php echo ($Department == "Neurology") ? "selected" : ""; ?>>Neurology</option>
                                         <option value="Dental" <?php echo ($Department == "Dental") ? "selected" : ""; ?>>Dental</option>
                                     </select>
-
                                     <p id="DepartmentError" class="error"></p>
                                 </td>
                             </tr>
-
                         </table>
                     </fieldset>
-
                     <br>
-
                     <fieldset>
                         <legend>Appointment Information</legend>
-
                         <table>
-
                             <tr>
                                 <td>
                                     <label for="AppointmentDate">Appointment Date:</label>

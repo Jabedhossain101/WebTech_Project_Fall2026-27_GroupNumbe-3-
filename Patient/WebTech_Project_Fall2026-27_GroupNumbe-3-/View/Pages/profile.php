@@ -63,17 +63,11 @@ require_once __DIR__ . "/../../Controller/PatientProfileController.php";
                 <div class="profile-card">
 
                     <div class="profile-top">
-
-                        <!-- <img src="../../Assets/MY image.png"
-                             id="logo"
-                             alt="Patient Image"> -->
-
                         <div class="profile-info">
 
                             <h2 id="DisplayName">
                                 <?php echo htmlspecialchars($Patient["patient_name"]); ?>
                             </h2>
-
                             <p>
                                 Patient ID: PAT-<?php echo htmlspecialchars($Patient["id"]); ?>
                             </p>
@@ -81,13 +75,10 @@ require_once __DIR__ . "/../../Controller/PatientProfileController.php";
                             <p class="patient-type">
                                 Registered Patient
                             </p>
-
                         </div>
-
                         <button type="button" id="EditButton">
                             Edit Profile
                         </button>
-
                     </div>
 
                     <form id="ProfileForm">
@@ -97,12 +88,10 @@ require_once __DIR__ . "/../../Controller/PatientProfileController.php";
                             <h3>Personal Information</h3>
 
                         </div>
-
                         <div class="details">
 
                             <!-- Patient Name -->
                             <div class="detail-box">
-
                                 <label for="PatientName">Full Name</label>
 
                                 <input
@@ -198,26 +187,17 @@ require_once __DIR__ . "/../../Controller/PatientProfileController.php";
                         <p id="SuccessMessage"></p>
 
                     </form>
-
                 </div>
-
             </div>
-
         </div>
 
         <!-- Footer -->
         <div class="footer">
-
             <h3>Medical Service Management System</h3>
-
             <p>Your Health, Our Priority</p>
-
             <p>Care for Every Patient, Every Day.</p>
-
         </div>
-
     </div>
-
 </body>
 </html>
 ```

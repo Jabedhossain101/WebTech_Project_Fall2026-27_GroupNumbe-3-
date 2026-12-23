@@ -21,12 +21,9 @@ require_once __DIR__ . "/../../Controller/PatientLogoutController.php";
                 <h1>Medical Service Management System</h1>
                 <p>Your Health, Our Priority</p>
             </div>
-
             <div class="page-layout">
-
                 <div class="sidebar">
                     <h3>Patient Menu</h3>
-
                     <a href="dashboard.php">Dashboard</a>
                     <a href="doctors.php">Find Doctors</a>
                     <a href="book-appointment.php">Book Appointment</a>
@@ -35,19 +32,13 @@ require_once __DIR__ . "/../../Controller/PatientLogoutController.php";
                     <a href="profile.php">My Profile</a>
                     <a href="logout.php" class="active">Logout</a>
                 </div>
-
                 <div class="main-content">
-
                     <div class="logout-box">
-
                         <h2>Logout Confirmation</h2>
-
                         <p>Are you sure you want to logout?</p>
-
                         <p>
                             Thank you for using our Medical Service Management System.
                         </p>
-
                         <div class="buttons">
 
                             <form method="post" action="">
@@ -61,11 +52,8 @@ require_once __DIR__ . "/../../Controller/PatientLogoutController.php";
                             <a href="dashboard.php" id="CancelButton">
                                 Cancel
                             </a>
-
                         </div>
-
                     </div>
-
                 </div>
             </div>
 
